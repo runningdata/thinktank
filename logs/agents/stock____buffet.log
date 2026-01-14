@@ -1,0 +1,21 @@
+
+============================================================
+[2026-01-13 09:19:39] Starting agent 'stock____buffet'
+============================================================
+
+[STDERR] D:\dev\thinktank\stocktank\agents\llmutils.py:5: FutureWarning: 
+[STDERR] 
+[STDERR] All support for the `google.generativeai` package has ended. It will no longer be receiving 
+[STDERR] updates or bug fixes. Please switch to the `google.genai` package as soon as possible.
+[STDERR] See README for more details:
+[STDERR] 
+[STDERR] https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+[STDERR] 
+[STDERR]   import google.generativeai as genai
+[STDERR] Error listing mods: 'gbk' codec can't encode character '\U0001f504' in position 0: illegal multibyte sequence
+[STDERR] Error in event handler: 'gbk' codec can't encode character '\U0001f4e5' in position 15: illegal multibyte sequence
+
+[2026-01-13 09:20:24] Stopping agent 'stock____buffet'
+[2026-01-13 09:20:25] Agent stopped
+============================================================
+
