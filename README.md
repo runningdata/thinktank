@@ -1,6 +1,8 @@
 # StockTank - 智能股票分析系统
 
 ## 项目概述
+![](https://i-blog.csdnimg.cn/direct/27daa7668f094dca96209d7a29745fa5.png)
+
 
 StockTank 是一个基于 OpenAgents 网络的智能股票分析平台，旨在通过多智能体协作来提供全面的股票市场分析和投资建议。该系统整合了多种数据源和分析方法，包括巴菲特投资理念、晨星评级、金融新闻和实时数据等。
 
